@@ -6,13 +6,18 @@ import './globals.css'
 const geist = localFont({ src: './fonts/geist-latin-variable.woff2', weight: '100 900', style: 'normal', display: 'swap', variable: '--font-geist-sans' })
 const geistMono = localFont({ src: './fonts/geist-mono-latin-variable.woff2', weight: '100 900', style: 'normal', display: 'swap', variable: '--font-geist-mono' })
 
-// Set SITE_URL to the official public origin before building for publication.
-// The local fallback supports development without inventing a public domain.
-const metadataBase = new URL(process.env.SITE_URL || 'http://localhost:3000')
+// Prefer the configured public origin, then Vercel's production hostname.
+// Never use a temporary preview hostname as the official sharing URL.
+const metadataBase = new URL(
+  process.env.SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : 'http://localhost:3000'),
+)
 const socialTitle = 'Dr. Edu Mourão | Cirurgião-Dentista'
-const socialDescription = 'Cirurgião-Dentista | CRO 15260. Cada sorriso, uma história.'
+const socialDescription = 'Cada sorriso, uma história. Conheça o Dr. Edu Mourão, agende sua consulta e encontre informações sobre seu atendimento odontológico.'
 const socialImage = {
-  url: '/images/og-image.png',
+  url: new URL('/images/og-image.png', metadataBase).toString(),
   width: 1200,
   height: 630,
   type: 'image/png',
