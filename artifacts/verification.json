@@ -1,0 +1,422 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "metrics": {
+      "top": 83.46875,
+      "bottom": 83.484375,
+      "height": 833.046875,
+      "horizontalCenterOffset": 0,
+      "tooth": {
+        "left": -36,
+        "bottom": 1032,
+        "position": "fixed",
+        "opacity": "0.4",
+        "filter": "grayscale(1)",
+        "pointerEvents": "none",
+        "loaded": true
+      },
+      "overflow": false,
+      "logo": {
+        "width": 180,
+        "height": 180,
+        "radius": "50%"
+      },
+      "fonts": [
+        {
+          "family": "geist",
+          "weight": "100 900",
+          "status": "loaded"
+        },
+        {
+          "family": "geist Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono",
+          "weight": "100 900",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        }
+      ],
+      "toothRendered": true,
+      "links": [
+        {
+          "href": "https://wa.me/5588999966471?text=Ol%C3%A1%2C%20Dr.%20Edu!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20agendamento%20de%20uma%20consulta.",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "http://127.0.0.1:3100/sobre",
+          "target": "",
+          "rel": ""
+        },
+        {
+          "href": "https://maps.app.goo.gl/hbr6bxg3za3B2PVw6",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    "errors": [],
+    "navigation": "passed",
+    "externalLinks": "click destinations verified; remote services intercepted"
+  },
+  {
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "metrics": {
+      "top": 96.546875,
+      "bottom": 96.5625,
+      "height": 830.890625,
+      "horizontalCenterOffset": 0,
+      "tooth": {
+        "left": -23.03125,
+        "bottom": 1047.03125,
+        "position": "fixed",
+        "opacity": "0.4",
+        "filter": "grayscale(1)",
+        "pointerEvents": "none",
+        "loaded": true
+      },
+      "overflow": false,
+      "logo": {
+        "width": 180,
+        "height": 180,
+        "radius": "50%"
+      },
+      "fonts": [
+        {
+          "family": "geist",
+          "weight": "100 900",
+          "status": "loaded"
+        },
+        {
+          "family": "geist Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono",
+          "weight": "100 900",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        }
+      ],
+      "toothRendered": true,
+      "links": [
+        {
+          "href": "https://wa.me/5588999966471?text=Ol%C3%A1%2C%20Dr.%20Edu!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20agendamento%20de%20uma%20consulta.",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "http://127.0.0.1:3100/sobre",
+          "target": "",
+          "rel": ""
+        },
+        {
+          "href": "https://maps.app.goo.gl/hbr6bxg3za3B2PVw6",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    "errors": [],
+    "navigation": "passed",
+    "externalLinks": "click destinations verified; remote services intercepted"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "metrics": {
+      "top": 89.03125,
+      "bottom": 89.046875,
+      "height": 753.921875,
+      "horizontalCenterOffset": 0,
+      "tooth": {
+        "left": -18,
+        "bottom": 950,
+        "position": "fixed",
+        "opacity": "0.4",
+        "filter": "grayscale(1)",
+        "pointerEvents": "none",
+        "loaded": true
+      },
+      "overflow": false,
+      "logo": {
+        "width": 150,
+        "height": 150,
+        "radius": "50%"
+      },
+      "fonts": [
+        {
+          "family": "geist",
+          "weight": "100 900",
+          "status": "loaded"
+        },
+        {
+          "family": "geist Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono",
+          "weight": "100 900",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        }
+      ],
+      "toothRendered": true,
+      "links": [
+        {
+          "href": "https://wa.me/5588999966471?text=Ol%C3%A1%2C%20Dr.%20Edu!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20agendamento%20de%20uma%20consulta.",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "http://127.0.0.1:3100/sobre",
+          "target": "",
+          "rel": ""
+        },
+        {
+          "href": "https://maps.app.goo.gl/hbr6bxg3za3B2PVw6",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    "errors": [],
+    "navigation": "passed",
+    "externalLinks": "click destinations verified; remote services intercepted"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "metrics": {
+      "top": 45.03125,
+      "bottom": 45.046875,
+      "height": 753.921875,
+      "horizontalCenterOffset": 0,
+      "tooth": {
+        "left": -18,
+        "bottom": 862,
+        "position": "fixed",
+        "opacity": "0.4",
+        "filter": "grayscale(1)",
+        "pointerEvents": "none",
+        "loaded": true
+      },
+      "overflow": false,
+      "logo": {
+        "width": 150,
+        "height": 150,
+        "radius": "50%"
+      },
+      "fonts": [
+        {
+          "family": "geist",
+          "weight": "100 900",
+          "status": "loaded"
+        },
+        {
+          "family": "geist Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono",
+          "weight": "100 900",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        }
+      ],
+      "toothRendered": true,
+      "links": [
+        {
+          "href": "https://wa.me/5588999966471?text=Ol%C3%A1%2C%20Dr.%20Edu!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20agendamento%20de%20uma%20consulta.",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "http://127.0.0.1:3100/sobre",
+          "target": "",
+          "rel": ""
+        },
+        {
+          "href": "https://maps.app.goo.gl/hbr6bxg3za3B2PVw6",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    "errors": [],
+    "navigation": "passed",
+    "externalLinks": "click destinations verified; remote services intercepted"
+  },
+  {
+    "viewport": {
+      "width": 375,
+      "height": 812
+    },
+    "metrics": {
+      "top": 28,
+      "bottom": 20.078125,
+      "height": 763.921875,
+      "horizontalCenterOffset": 0,
+      "tooth": {
+        "left": -18,
+        "bottom": 830,
+        "position": "fixed",
+        "opacity": "0.4",
+        "filter": "grayscale(1)",
+        "pointerEvents": "none",
+        "loaded": true
+      },
+      "overflow": false,
+      "logo": {
+        "width": 150,
+        "height": 150,
+        "radius": "50%"
+      },
+      "fonts": [
+        {
+          "family": "geist",
+          "weight": "100 900",
+          "status": "loaded"
+        },
+        {
+          "family": "geist Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono",
+          "weight": "100 900",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        }
+      ],
+      "toothRendered": true,
+      "links": [
+        {
+          "href": "https://wa.me/5588999966471?text=Ol%C3%A1%2C%20Dr.%20Edu!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20agendamento%20de%20uma%20consulta.",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "http://127.0.0.1:3100/sobre",
+          "target": "",
+          "rel": ""
+        },
+        {
+          "href": "https://maps.app.goo.gl/hbr6bxg3za3B2PVw6",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    "errors": [],
+    "navigation": "passed",
+    "externalLinks": "click destinations verified; remote services intercepted"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "metrics": {
+      "top": 28,
+      "bottom": -254.921875,
+      "height": 794.921875,
+      "horizontalCenterOffset": 0,
+      "tooth": {
+        "left": -18,
+        "bottom": 586,
+        "position": "fixed",
+        "opacity": "0.4",
+        "filter": "grayscale(1)",
+        "pointerEvents": "none",
+        "loaded": true
+      },
+      "overflow": false,
+      "logo": {
+        "width": 150,
+        "height": 150,
+        "radius": "50%"
+      },
+      "fonts": [
+        {
+          "family": "geist",
+          "weight": "100 900",
+          "status": "loaded"
+        },
+        {
+          "family": "geist Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono",
+          "weight": "100 900",
+          "status": "unloaded"
+        },
+        {
+          "family": "geistMono Fallback",
+          "weight": "normal",
+          "status": "unloaded"
+        }
+      ],
+      "toothRendered": true,
+      "links": [
+        {
+          "href": "https://wa.me/5588999966471?text=Ol%C3%A1%2C%20Dr.%20Edu!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20agendamento%20de%20uma%20consulta.",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "http://127.0.0.1:3100/sobre",
+          "target": "",
+          "rel": ""
+        },
+        {
+          "href": "https://maps.app.goo.gl/hbr6bxg3za3B2PVw6",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    "errors": [],
+    "navigation": "passed",
+    "externalLinks": "click destinations verified; remote services intercepted"
+  }
+]
